@@ -13,8 +13,8 @@
 <p align="center">
 
 
-<a href="https://www.linkedin.com/in/sadabbinrafiqdhrubo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-abidshahriar-blue?style=flat-square&logo=linkedin"></a>
-<a href="https://www.instagram.com/sadab_dhrubo/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-find.abid-blue?style=flat-square&logo=instagram"></a>
-<a href="mailto:sadabdhrubo@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-abidshahriar7@gmail.com-blue?style=flat-square&logo=gmail"></a>
+<a href="https://www.linkedin.com/in/sadabbinrafiqdhrubo/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-sadabbinrafiqdhrubo-blue?style=flat-square&logo=linkedin"></a>
+<a href="https://www.instagram.com/sadab_dhrubo/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-sadab_dhrubo-blue?style=flat-square&logo=instagram"></a>
+<a href="mailto:sadabdhrubo@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-sadabdhrubo@gmail.com-blue?style=flat-square&logo=gmail"></a>
 
 </p>
