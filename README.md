@@ -30,13 +30,6 @@ Full-Stack JavaScript & TypeScript Software Engineer with **4+ years** of produc
 
 ---
 
-### 🎓 Education
-
-- **B.Sc. in Computer Science** — Bangladesh University *(Aug 2023 – Expected Aug 2027)*
-- **Diploma in Graphic Design** — Government Graphic Arts Institute, Dhaka *(Aug 2018 – Apr 2023)*
-
----
-
 ### 📊 GitHub Stats
 
 ![github stats](https://github-readme-stats.vercel.app/api?username=sadabdhrubo1997&show_icons=true)
