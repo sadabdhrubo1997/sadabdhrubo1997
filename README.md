@@ -26,7 +26,6 @@ Full-Stack JavaScript & TypeScript Software Engineer with **4+ years** of produc
 - **Backend & Data:** Node.js, Express, PostgreSQL, Drizzle ORM, Redis, Stripe, better-auth, React Email, ExcelJS, sharp, S3-compatible Object Storage
 - **Tooling:** Monorepos, Biome, ESLint, Git
 - **Backend & Deployment (Familiar With):** NestJS, Prisma, RabbitMQ, BullMQ, Socket.IO, Docker, GitHub Actions, GHCR, Nginx, Cloudflare Tunnel, Ubuntu VPS, PM2, Infisical
-- **Domain Knowledge:** Asset Management, Procure-to-Pay, Inventory Management
 
 ---
 
