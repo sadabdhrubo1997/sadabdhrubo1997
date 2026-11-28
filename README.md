@@ -6,19 +6,6 @@ Full-Stack JavaScript & TypeScript Software Engineer with **4+ years** of produc
 
 ---
 
-### 💼 Experience
-
-**Software Engineer — REDQ Technologies, Dhaka** *(Oct 2022 – Present)*
-- **Enterprise ERP Platform (Asset Management, Procurement & Inventory)** *(Jun 2024 – Present)*
-  - Built end-to-end Asset Management lifecycle features (registration, depreciation, revaluation, transfers, disposal, inspections), PostgreSQL/Drizzle schema changes, and bulk spreadsheet imports with validation and approval workflows.
-  - Contributed to Procurement & Inventory Management (stock movement, purchase requests, vendor quote comparisons, purchase orders, contract revision checks, goods receipts, invoicing) and OCR-assisted supplier/quote intake.
-  - Designed a configurable Excel template builder and shared analytics dashboards, reporting charts, and reusable UI components.
-- **Commercial Web Products & ThemeForest Templates** *(Oct 2022 – May 2024)*
-  - **Filekit**: Built the responsive workspace dashboard and landing page for a full-stack commercial Digital Asset Management product.
-  - **Isomorphic & ThemeForest Templates**: Developed store-analytics dashboards, multi-layout navigation, search/filtering, dark mode, i18n, and PWA support.
-
----
-
 ### 🛠 Tech Stack
 
 - **Languages:** TypeScript, JavaScript (ES6+), SQL, HTML5, CSS3
