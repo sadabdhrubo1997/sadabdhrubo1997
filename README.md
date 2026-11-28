@@ -17,10 +17,6 @@ Full-Stack JavaScript & TypeScript Software Engineer with **4+ years** of produc
   - **Filekit**: Built the responsive workspace dashboard and landing page for a full-stack commercial Digital Asset Management product.
   - **Isomorphic & ThemeForest Templates**: Developed store-analytics dashboards, multi-layout navigation, search/filtering, dark mode, i18n, and PWA support.
 
-**Full-Stack Software Engineer — Freelance**
-- **Reputation Management Platform (User & Admin Portals)**: Built full-stack features across Express API, Next.js user/admin portals, `better-auth`, PostgreSQL/Drizzle ORM, RabbitMQ/Redis/Socket.IO review ingestion & real-time notifications, Stripe subscriptions & QR review card ordering, RBAC, and Docker + GitHub Actions CI/CD.
-- **Figicon (Subscription Icon Library)**: Built the frontend storefront and admin panel (React, Next.js, TypeScript, Tailwind CSS) and resolved Prisma/PostgreSQL query fixes.
-
 ---
 
 ### 🛠 Tech Stack
